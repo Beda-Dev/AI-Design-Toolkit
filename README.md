@@ -13,6 +13,20 @@ Ce dépôt centralise les outils et les méthodes pour concevoir des interfaces 
 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Concevoir une identité et un système de design | [Installation et usage](guides/ui-ux-pro-max.md) |
 | [Web Design Guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | Auditer l'ergonomie et l'accessibilité | [Installation et usage](guides/web-design-guidelines.md) |
 
+## Exemples visuels : avant / après
+
+Ces maquettes originales illustrent des choix de conception sur un produit fictif. Elles ne sont pas des captures de véritables applications ni des résultats de benchmark.
+
+### Tableau de bord financier
+
+![Comparaison entre cartes génériques et tableau de bord orienté transactions](examples/dashboard-avant-apres.png)
+
+### Landing page
+
+![Comparaison entre une promesse marketing générique et une présentation explicite du service](examples/landing-avant-apres.png)
+
+[Lire les explications et les limites des exemples](examples/README.md).
+
 ## Démarrage rapide
 
 1. Clone ce dépôt pour conserver les références et les modèles :
